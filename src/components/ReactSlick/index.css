@@ -1,0 +1,6 @@
+.react-slick-item {padding: 0 5px}
+.poster {display:block; aspect-ratio:1.75; object-fit:cover; border-radius:7px}
+.slick-prev:before,.slick-next:before {color:#f4f0ed}
+.slick-disabled {visibility:hidden}
+.loader-container,.failure-view-container {display:grid;justify-items:center;align-content:center;min-height:160px}
+.failure-view-img {max-width:110px}
