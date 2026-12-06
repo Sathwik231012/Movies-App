@@ -6,7 +6,7 @@ A responsive React app for discovering movies. Browse trending, original, and po
 
 [Open Movies App on Vercel](https://movies-app-six-mauve.vercel.app)
 
-Use these CCBP demo credentials to sign in.
+Use these demo credentials to sign in.
 
 | Field | Value |
 | --- | --- |
