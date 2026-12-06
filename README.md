@@ -1,6 +1,6 @@
 # Movies App
 
-A responsive React app for discovering movies through the CCBP Movies API. Browse trending, original, and popular titles, search the catalog, and explore movie details and related titles.
+A responsive React app for discovering movies. Browse trending, original, and popular titles, search the catalog, and explore movie details and related titles.
 
 ## Live demo
 
@@ -36,6 +36,4 @@ Open the local URL printed by Vite and use the demo credentials above. Run `npm 
 
 ## Tech stack
 
-React, Vite, React Router, React Slick, and the CCBP Movies API.
-
-The project passed all 130 CCBP grading checks.
+React, Vite, React Router.
